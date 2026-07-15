@@ -1,16 +1,160 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**momo840505/momo840505** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Momo 👋
 
-Here are some ideas to get you started:
+### Data Science · Data Engineering · Analytics · AI Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build end-to-end data and AI projects that connect  
+**data pipelines, analytics, machine learning, APIs, dashboards, cloud architecture, and deployment.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-momo840505-181717?style=for-the-badge&logo=github)](https://github.com/momo840505)
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Master of Data Science at **The University of Western Australia**
+- 💼 Previous experience in product development and cross-functional business operations
+- 🔍 Target roles: **Data Scientist, Data Engineer, Analytics Engineer, and AI Engineer**
+- 🧩 Interested in transforming raw data into reliable pipelines, business insights, and usable applications
+- 🚀 Currently strengthening my skills in **AWS, PySpark, dbt, MLOps, LLM evaluation, monitoring, and infrastructure as code**
+
+---
+
+## 🚀 Featured Projects
+
+### 🛡️ [Cyber Risk Intelligence Lakehouse](https://github.com/momo840505/cyber-risk-intelligence-lakehouse)
+
+An end-to-end cyber-risk data platform that combines vulnerability intelligence, lakehouse processing, analytics engineering, machine learning, explainability, API serving, monitoring, and infrastructure-as-code design.
+
+**Highlights**
+
+- PySpark Bronze, Silver, and Gold lakehouse pipeline
+- dbt transformation and analytical data models
+- Machine-learning vulnerability prioritisation
+- SHAP explainability and MLflow experiment tracking
+- FastAPI prediction and remediation endpoints
+- Docker, Terraform, AWS architecture, and CI workflows
+
+**Tech:** PySpark · dbt · DuckDB · scikit-learn · SHAP · MLflow · FastAPI · Docker · Terraform · AWS
+
+---
+
+### 📈 [Retail Demand Forecasting](https://github.com/momo840505/retail-demand-forecasting)
+
+A production-oriented retail forecasting system built from more than **3 million historical records**, with chronological validation, API serving, and an interactive dashboard.
+
+**Highlights**
+
+- Four-fold chronological backtesting with a 16-day forecast horizon
+- XGBoost pooled RMSLE of **0.3877**
+- XGBoost pooled WAPE of **12.78%**
+- Approximately **24.5% WAPE improvement** over the best baseline
+- FastAPI prediction service and responsive Streamlit dashboard
+- Automated tests and GitHub Actions CI
+
+**Tech:** Python · pandas · XGBoost · scikit-learn · FastAPI · Streamlit · pytest · GitHub Actions
+
+---
+
+### ✈️ [Flight Reliability Platform](https://github.com/momo840505/flight-reliability-platform)
+
+An aviation analytics platform that transforms U.S. flight operations data into a validated dimensional warehouse and executive Power BI dashboard.
+
+**Highlights**
+
+- Processed **547,271 flight records**
+- Data validation and transformation pipeline
+- PostgreSQL star schema with fact and dimension tables
+- SQL analytical views for delays, cancellations, airlines, airports, and routes
+- Multi-page Power BI dashboard for operational analysis
+
+**Tech:** Python · PostgreSQL · SQL · dimensional modelling · Power BI
+
+---
+
+### 🎮 [GameWise AI](https://github.com/momo840505/gamewise-ai)
+
+A hybrid game discovery and recommendation application combining structured filters, lexical retrieval, semantic matching, ranking logic, and grounded AI-generated explanations.
+
+**Highlights**
+
+- Searchable catalogue of approximately **1,500 games**
+- Hybrid retrieval and recommendation pipeline
+- Structured filtering and query normalisation
+- Grounded AI-generated recommendation explanations
+- Automated retrieval evaluation scenarios
+- Responsive Streamlit interface and test suite
+
+**Tech:** Python · information retrieval · OpenAI API · Streamlit · pytest · GitHub Actions
+
+---
+
+### 💧 [Smart Hydro Alert](https://github.com/momo840505/smart-hydro-alert)
+
+A full-stack IoT monitoring and alerting system that connects physical sensors, real-time messaging, backend services, persistence, notifications, and a web dashboard.
+
+**Highlights**
+
+- ESP32 sensor integration
+- MQTT real-time communication
+- FastAPI backend and MongoDB persistence
+- WebSocket live updates
+- Telegram alert notifications
+- Six validated operating and alert scenarios
+
+**Tech:** ESP32 · MQTT · FastAPI · MongoDB · React · WebSocket · Telegram API
+
+---
+
+## 🧰 Technology Stack
+
+### Languages and Analytics
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-006600?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+### Data Engineering and Databases
+
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+### APIs, MLOps and Cloud
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+---
+
+## 🎯 Current Focus
+
+- Building tested and observable data pipelines
+- Developing retrieval-based AI applications with measurable evaluation
+- Applying MLOps across training, versioning, deployment, and monitoring
+- Designing cloud-ready data and machine-learning systems
+- Connecting technical outputs to business and operational decisions
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile
+
+Explore the repositories above for architecture, implementation, testing, results, limitations, and future improvements.
+
+</div>
