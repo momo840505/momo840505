@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # Hi, I'm Momo 👋
 
@@ -33,10 +33,10 @@ An end-to-end cyber-risk data platform that combines vulnerability intelligence,
 
 - PySpark Bronze, Silver, and Gold lakehouse pipeline
 - dbt transformation and analytical data models
-- Machine-learning vulnerability prioritisation
+- Machine-learning exploitation-likelihood classifier, trained and validated to avoid label leakage
 - SHAP explainability and MLflow experiment tracking
 - FastAPI prediction and remediation endpoints
-- Docker, Terraform, AWS architecture, and CI workflows
+- Docker, Terraform, AWS architecture, and CI test workflows
 
 **Tech:** PySpark · dbt · DuckDB · scikit-learn · SHAP · MLflow · FastAPI · Docker · Terraform · AWS
 
@@ -66,12 +66,12 @@ An aviation analytics platform that transforms U.S. flight operations data into 
 **Highlights**
 
 - Processed **547,271 flight records**
-- Data validation and transformation pipeline
+- Data validation and transformation pipeline, with unit tests covering the core cleaning logic
 - PostgreSQL star schema with fact and dimension tables
 - SQL analytical views for delays, cancellations, airlines, airports, and routes
 - Multi-page Power BI dashboard for operational analysis
 
-**Tech:** Python · PostgreSQL · SQL · dimensional modelling · Power BI
+**Tech:** Python · PostgreSQL · SQL · dimensional modelling · Power BI · pytest
 
 ---
 
@@ -101,6 +101,7 @@ A full-stack IoT monitoring and alerting system that connects physical sensors, 
 - ESP32 sensor integration
 - MQTT real-time communication
 - FastAPI backend and MongoDB persistence
+- API-key authentication and a restrictive CORS policy on state-changing endpoints
 - WebSocket live updates
 - Telegram alert notifications
 - Six validated operating and alert scenarios
