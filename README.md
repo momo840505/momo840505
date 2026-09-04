@@ -72,7 +72,7 @@ A production-oriented retail forecasting system built from more than **3 million
 - Approximately **24.5% WAPE improvement** over the best baseline
 - FastAPI prediction service and responsive Streamlit dashboard
 - Automated tests and GitHub Actions CI
-- **Live demo:** [Streamlit dashboard](https://retail-demand-forecasting-momo.streamlit.app) · [API docs](https://retail-demand-forecasting-api-momo.onrender.com/docs) · [Tableau executive dashboard](https://public.tableau.com/app/profile/wei.ting.mo/viz/RetailDemandForecastingExecutiveOverview/RetailDemandForecastingExecutiveOverview)
+- **Live demo:** [Streamlit dashboard](https://retail-demand-forecasting-momo.streamlit.app) · [API docs](https://retail-demand-forecasting-api-momo.onrender.com/docs) · [Tableau executive dashboard](https://public.tableau.com/app/profile/wei.ting.mo/viz/RetailDemandForecastingExecutiveOverview/RetailDemandForecastingExecutiveOverview) · [AWS Elastic Beanstalk API](http://retail-forecast-env.eba-vwkt2222.ap-southeast-2.elasticbeanstalk.com/docs)
 
 **Tech:** Python · pandas · XGBoost · scikit-learn · FastAPI · Streamlit · pytest · GitHub Actions
 
