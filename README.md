@@ -25,6 +25,24 @@ I build end-to-end data and AI projects that connect
 
 ## 🚀 Featured Projects
 
+### 🧭 [Career Copilot Agent](https://github.com/momo840505/career-copilot-agent)
+
+An evidence-grounded job-application copilot: a RAG pipeline plus a self-correcting LangGraph agent that analyzes skill gaps against a resume/portfolio and drafts citation-backed cover letters, with a human-in-the-loop review step.
+
+**Highlights**
+
+- RAG retrieval over resume and project evidence, with Pydantic schemas that enforce every claim cites a real evidence chunk
+- LangGraph writer/critic self-correction loop with a bounded revision budget and human-in-the-loop review
+- FastAPI backend with access-code gating, per-client history, and structured observability (`/metrics`)
+- React dashboard for job-description input, skill-gap visualization, and cover-letter generation
+- Deployed live on Render with Docker, plus a two-tier GitHub Actions CI (fast unit tests on every push, real-API eval gate on main)
+- **Live demo:** [career-copilot-agent.onrender.com](https://career-copilot-agent.onrender.com)
+
+**Tech:** Python · LangGraph · LangChain · OpenAI API · ChromaDB · FastAPI · React · SQLite · Docker · GitHub Actions
+
+---
+
+
 ### 🛡️ [Cyber Risk Intelligence Lakehouse](https://github.com/momo840505/cyber-risk-intelligence-lakehouse)
 
 An end-to-end cyber-risk data platform that combines vulnerability intelligence, lakehouse processing, analytics engineering, machine learning, explainability, API serving, monitoring, and infrastructure-as-code design.
