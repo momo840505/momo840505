@@ -2,7 +2,7 @@
 
 I recently completed a Master of Data Science at the University of Western Australia.
 
-Most of my projects started from something I wanted to understand properly rather than from a checklist of tools. I like working through the whole problem: checking the data, deciding how to model it, building the API or dashboard around it, and then testing the parts that can fail.
+I like working through the whole problem: checking the data, deciding how to model it, building the API or dashboard around it, and then testing the parts that can fail.
 
 I am currently looking at roles around:
 
@@ -13,6 +13,20 @@ I am currently looking at roles around:
 - Applied Machine Learning
 
 ## Projects
+
+### Smart Hydro Alert
+
+An IoT water-monitoring prototype that started as a university team project.
+
+The original hardware used an ESP32, flow sensor, presence sensor, and water-contact sensor. My later work focused mainly on the monitoring logic, backend, simulator, dashboard, tests, and deployment setup.
+
+The current software uses MQTT for sensor messages, FastAPI and MongoDB on the backend, WebSocket updates for the React dashboard, Telegram alerts, and device offline detection.
+
+**Tech:** ESP32, MQTT, Python, FastAPI, MongoDB, WebSocket, React, Docker
+
+[View repository](https://github.com/momo840505/smart-hydro-alert)
+
+---
 
 ### Career Copilot Agent
 
@@ -86,18 +100,6 @@ I added Traditional Chinese query support and regression tests for several langu
 
 ---
 
-### Smart Hydro Alert
-
-An IoT water-monitoring prototype that started as a university team project.
-
-The original hardware used an ESP32, flow sensor, presence sensor, and water-contact sensor. My later work focused mainly on the monitoring logic, backend, simulator, dashboard, tests, and deployment setup.
-
-The current software uses MQTT for sensor messages, FastAPI and MongoDB on the backend, WebSocket updates for the React dashboard, Telegram alerts, and device offline detection.
-
-**Tech:** ESP32, MQTT, Python, FastAPI, MongoDB, WebSocket, React, Docker
-
-[View repository](https://github.com/momo840505/smart-hydro-alert)
-
 ## Tools I use most
 
 **Data:** Python, SQL, PostgreSQL, pandas, PySpark, dbt, DuckDB, Parquet
@@ -114,7 +116,6 @@ The current software uses MQTT for sensor messages, FastAPI and MongoDB on the b
 
 ## What I'm learning now
 
-- Modbus and industrial communication protocols
 - IoT edge and device monitoring
 - Cloud data pipelines
 - Local LLM deployment
