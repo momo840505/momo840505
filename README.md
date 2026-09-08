@@ -1,248 +1,125 @@
-# Hi, I'm Momo 👋
+# Hi, I'm Momo
 
-I recently completed my Master of Data Science at the University of Western Australia.
+I recently completed a Master of Data Science at the University of Western Australia.
 
-I enjoy building projects that connect data, machine learning, AI and real applications. Most of my recent projects cover the full workflow, including data collection, data processing, model development, APIs, dashboards and deployment.
+Most of my projects started from something I wanted to understand properly rather than from a checklist of tools. I like working through the whole problem: checking the data, deciding how to model it, building the API or dashboard around it, and then testing the parts that can fail.
 
-Recently, I have also been spending more time on IoT and AIoT systems, especially projects involving sensors, MQTT, backend services and real-time monitoring.
+I am currently looking at roles around:
 
-I am currently interested in opportunities related to:
+- Data Engineering
+- Data Analytics / BI
+- AI Engineering
+- IoT / AIoT
+- Applied Machine Learning
 
-* Data Engineering
-* AI Engineering
-* IoT / AIoT Engineering
-* Applied Machine Learning
+## Projects
 
----
+### Career Copilot Agent
 
-## Featured Projects
+A job-application helper that compares a job description with my portfolio data, retrieves evidence for each requirement, and drafts a cover letter from that evidence.
 
-### 🤖 Career Copilot Agent
+I used LangGraph for the drafting flow, ChromaDB for retrieval, FastAPI for the backend, and React for the frontend. The draft goes through a critic step and then pauses for human review before it can be approved.
 
-An AI job application assistant that compares a job description with a resume and project experience, retrieves relevant evidence and generates a grounded cover letter.
+The repo also includes checks for citation validity, missing-skill leakage, structured-output failures, retrieval quality, and the draft revision loop.
 
-What I worked on:
-
-* Built an agent workflow with LangGraph
-* Added RAG to retrieve evidence from resumes and project documents
-* Used structured outputs and validation for LLM responses
-* Added a writer and critic loop for draft revision
-* Added human approval before the final result
-* Built a FastAPI backend and React frontend
-* Added evaluation tests for citation quality and groundedness
-* Containerised the application with Docker
-* Deployed the project online
-
-**Tech:** Python, LangGraph, OpenAI API, RAG, ChromaDB, FastAPI, React, Docker, GitHub Actions
+**Tech:** Python, LangGraph, OpenAI API, ChromaDB, FastAPI, React, Docker, GitHub Actions
 
 [View repository](https://github.com/momo840505/career-copilot-agent)
 
 ---
 
-### 🔐 Cyber Risk Intelligence Lakehouse
+### Cyber Risk Intelligence Lakehouse
 
-A data and AI project that collects public vulnerability data and turns it into a risk analysis pipeline.
+A cyber-risk data project built from CISA KEV, FIRST EPSS, and NVD data.
 
-The project combines data engineering, machine learning and an AI remediation assistant.
+The pipeline uses PySpark for Bronze/Silver/Gold processing, DuckDB and dbt for analytics, and a Random Forest model for a retrospective ranking task: given mature CVEs, rank which ones are more likely to receive a CISA KEV designation within 180 days of NVD publication.
 
-What I worked on:
+The API returns an uncalibrated triage score rather than calling it an exploitation probability. I also added a retrieval-assisted remediation rule engine that combines a small local knowledge base with CVE-specific rules. It does not use a generative model for remediation text.
 
-* Collected vulnerability data from NVD, CISA KEV and EPSS
-* Built Bronze, Silver and Gold data layers
-* Used Spark and Python for data processing
-* Built dbt models for analytics
-* Trained a model to identify vulnerabilities more likely to be exploited
-* Used SHAP and MLflow for model analysis and experiment tracking
-* Built a FastAPI service and dashboard
-* Added a RAG-based remediation assistant
-* Created Terraform configuration for an AWS deployment architecture
-* Added automated tests and CI workflows
+The repo includes SHAP, MLflow, Docker, Terraform, CI checks, a FastAPI service, and a Streamlit dashboard. The AWS Terraform is validated in CI, but I do not describe it as deployed because I have not applied that infrastructure.
 
-**Tech:** Python, PySpark, dbt, DuckDB, scikit-learn, MLflow, SHAP, FastAPI, RAG, Docker, Terraform, AWS
+**Tech:** Python, PySpark, dbt, DuckDB, scikit-learn, MLflow, SHAP, FastAPI, Docker, Terraform, AWS
 
 [View repository](https://github.com/momo840505/cyber-risk-intelligence-lakehouse)
 
 ---
 
-### 💧 Smart Hydro Alert
+### Retail Demand Forecasting
 
-An IoT water monitoring system designed to detect unusual water usage and possible leaks.
+A demand-forecasting project using more than 3 million historical retail records.
 
-This was originally developed as a university team project. I worked on the sensing logic and system integration, and I am continuing to improve the project as part of my IoT learning.
+I used chronological backtesting and horizon-safe lag features so the model does not learn from future sales by accident. The XGBoost model reached a pooled WAPE of 12.78%, around 24.5% better than the best baseline in the same backtest setup.
 
-What the system includes:
+I also connected the forecasts to a simple replenishment calculation with lead time, safety stock, inbound inventory, minimum order quantity, and case-pack rounding. The project has a Streamlit dashboard, a FastAPI service, a Tableau dashboard, tests, CI, and an AWS Elastic Beanstalk deployment of the API.
 
-* ESP32-based sensor device
-* Water flow monitoring
-* Human presence detection
-* Water contact detection
-* MQTT communication
-* FastAPI backend
-* MongoDB data storage
-* WebSocket real-time updates
-* Telegram alerts
-* React dashboard
-* Sensor simulator for testing
-* Docker-based local environment
-
-The alert logic combines multiple sensor readings instead of relying on a single sensor. This helps distinguish normal water usage from possible leaks or abnormal situations.
-
-**Tech:** ESP32, MQTT, Python, FastAPI, MongoDB, WebSocket, React, Docker
-
-[View repository](https://github.com/momo840505/smart-hydro-alert)
-
----
-
-### 📈 Retail Demand Forecasting
-
-An end-to-end demand forecasting project using more than 3 million historical retail records.
-
-The main goal was not only to predict future demand, but also to turn the forecast into useful replenishment information.
-
-What I worked on:
-
-* Built a time-series feature engineering pipeline
-* Used chronological backtesting instead of random train/test splitting
-* Created lag and rolling features that avoid future-data leakage
-* Compared several baseline forecasting methods
-* Trained an XGBoost forecasting model
-* Reached a pooled WAPE of 12.78%
-* Improved WAPE by about 24.5% compared with the best baseline
-* Added inventory and replenishment calculations
-* Built a FastAPI prediction API
-* Built a Streamlit application
-* Created a Tableau dashboard
-* Deployed the API to AWS Elastic Beanstalk
-* Added automated tests and CI
-
-**Tech:** Python, pandas, XGBoost, scikit-learn, FastAPI, Streamlit, Tableau, Docker, AWS
+**Tech:** Python, pandas, XGBoost, FastAPI, Streamlit, Tableau, Docker, AWS
 
 [View repository](https://github.com/momo840505/retail-demand-forecasting)
 
 ---
 
-### ✈️ Flight Reliability Platform
+### Flight Reliability Platform
 
-A data engineering and analytics project built using U.S. flight performance data.
+A data engineering and BI project using U.S. Bureau of Transportation Statistics flight data.
 
-The project focuses on turning a large raw CSV dataset into a structured analytics pipeline and reporting system.
+The current pilot covers January 2024: 547,271 scheduled flight segments. The pipeline validates the raw extract, cleans it with Python, writes Parquet, loads a PostgreSQL star schema, checks the warehouse again, and exposes SQL views used by a Power BI report.
 
-What I worked on:
+While testing the loader I found and fixed a transaction bug where a row-count mismatch was being detected after the load had already committed. I also added validation for bad HHMM values and warehouse-required fields.
 
-* Processed more than 500,000 flight records
-* Profiled and validated raw data
-* Cleaned and transformed the dataset with Python
-* Converted CSV data to Parquet
-* Designed a PostgreSQL star schema
-* Built fact and dimension tables
-* Created SQL analytics views
-* Added data validation checks
-* Built a multi-page Power BI dashboard for airline, airport and route analysis
-
-**Tech:** Python, pandas, PostgreSQL, SQL, Parquet, Power BI
+**Tech:** Python, pandas, PostgreSQL, SQL, Parquet, Power BI, pytest, GitHub Actions
 
 [View repository](https://github.com/momo840505/flight-reliability-platform)
 
 ---
 
-### 🎮 GameWise AI
+### GameWise AI
 
-A game search and recommendation project that combines traditional filtering with semantic search.
+A Steam game search and recommendation project that combines hard filters with semantic ranking.
 
-Instead of using embeddings alone, the system first applies hard constraints such as price, platform and review score, and then ranks the remaining games using semantic similarity and other signals.
+Queries can include price, review score, platform, release year, play mode, and game concepts. Hard constraints are applied before ranking, so a semantically similar game cannot come back if it breaks an explicit requirement.
 
-What I worked on:
+I added Traditional Chinese query support and regression tests for several language edge cases, including Chinese text next to English platform names and ambiguous phrases such as `coop` in `chicken coop`.
 
-* Built structured query filtering
-* Added sentence-transformer embeddings
-* Designed a hybrid ranking method
-* Added support for Traditional Chinese queries
-* Added recommendation explanations
-* Created evaluation scenarios for search behaviour
-* Built automated tests
-* Deployed the application with Streamlit
-
-**Tech:** Python, sentence-transformers, semantic search, pandas, Streamlit
+**Tech:** Python, sentence-transformers, pandas, semantic search, Streamlit, pytest
 
 [View repository](https://github.com/momo840505/gamewise-ai)
 
 ---
 
-## Tools and Technologies
+### Smart Hydro Alert
 
-### Data
+An IoT water-monitoring prototype that started as a university team project.
 
-* Python
-* SQL
-* PostgreSQL
-* pandas
-* PySpark
-* dbt
-* DuckDB
-* Parquet
+The original hardware used an ESP32, flow sensor, presence sensor, and water-contact sensor. My later work focused mainly on the monitoring logic, backend, simulator, dashboard, tests, and deployment setup.
 
-### Machine Learning
+The current software uses MQTT for sensor messages, FastAPI and MongoDB on the backend, WebSocket updates for the React dashboard, Telegram alerts, and device offline detection.
 
-* scikit-learn
-* XGBoost
-* Time-series forecasting
-* Feature engineering
-* Model evaluation
-* SHAP
-* MLflow
+**Tech:** ESP32, MQTT, Python, FastAPI, MongoDB, WebSocket, React, Docker
 
-### AI
+[View repository](https://github.com/momo840505/smart-hydro-alert)
 
-* LLM applications
-* RAG
-* LangGraph
-* Vector search
-* Prompt and response evaluation
-* FastAPI
+## Tools I use most
 
-### IoT
+**Data:** Python, SQL, PostgreSQL, pandas, PySpark, dbt, DuckDB, Parquet
 
-* ESP32
-* MQTT
-* Sensor data processing
-* Real-time monitoring
-* WebSocket
-* IoT backend development
+**Machine learning:** scikit-learn, XGBoost, time-series forecasting, feature engineering, SHAP, MLflow
 
-### Engineering
+**AI applications:** RAG, LangGraph, vector search, structured outputs, evaluation, FastAPI
 
-* Docker
-* GitHub Actions
-* Terraform
-* AWS
-* REST APIs
-* Linux
+**IoT:** ESP32, MQTT, sensor data processing, WebSocket, device monitoring
 
-### Visualisation
+**Engineering:** Docker, GitHub Actions, Terraform, AWS, REST APIs, Linux
 
-* Power BI
-* Tableau
-* Streamlit
+**BI / visualisation:** Power BI, Tableau, Streamlit
 
----
+## What I'm learning now
 
-## What I'm Learning Now
-
-I am currently continuing to improve my knowledge in:
-
-* IoT and edge computing
-* MQTT device communication
-* Modbus and industrial communication protocols
-* IoT device monitoring
-* Cloud-based data pipelines
-* AI agents and tool calling
-* Local LLM deployment
-* MLOps and model monitoring
-
----
+- Modbus and industrial communication protocols
+- IoT edge and device monitoring
+- Cloud data pipelines
+- Local LLM deployment
+- MLOps and model monitoring
 
 ## Contact
 
-* GitHub: [github.com/momo840505](https://github.com/momo840505)
-
-Thanks for visiting my profile.
+GitHub: [github.com/momo840505](https://github.com/momo840505)
